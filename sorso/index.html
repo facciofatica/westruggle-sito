@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sorso. · Tieni il conto dell'acqua che bevi</title>
+<meta name="description" content="sorso. è un'app Android gratuita per tenere il conto dell'acqua che bevi: un tocco per ogni bicchiere, senza account e senza pubblicità.">
+<meta property="og:title" content="sorso. · Tieni il conto dell'acqua che bevi">
+<meta property="og:description" content="sorso. è un'app Android gratuita per tenere il conto dell'acqua che bevi: un tocco per ogni bicchiere, senza account e senza pubblicità.">
+<meta property="og:url" content="https://westruggle.app/sorso/">
+<meta name="theme-color" content="#F1ECE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#06141B" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 200%22%3E%3Cpath fill=%22%23101114%22 d=%22M58 12 L77 44 L93 20 L101 52 L118 55 L168 33 Q184 28 186 40 Q187 50 178 56 L176 58 L150 72 L137 82 L128 92 L140 99 L123 105 L134 114 L117 119 L125 192 L52 192 L57 146 L42 138 L57 128 L40 116 L56 107 L44 94 L60 86 L52 60 Z%22/%3E%3Ccircle fill=%22%232340E8%22 cx=%22180%22 cy=%2240%22 r=%228%22/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wolf" viewBox="0 0 200 200">
+<path fill="var(--b)" d="M58 12 L77 44 L93 20 L101 52 L118 55 L168 33 Q184 28 186 40 Q187 50 178 56 L176 58 L150 72 L137 82 L128 92 L140 99 L123 105 L134 114 L117 119 L125 192 L52 192 L57 146 L42 138 L57 128 L40 116 L56 107 L44 94 L60 86 L52 60 Z"/>
+<circle fill="var(--c)" cx="119" cy="69" r="9.5"/>
+<circle fill="var(--b)" cx="124" cy="65.5" r="4"/>
+<path fill="none" stroke="var(--c)" stroke-width="4" stroke-linecap="round" d="M106 60 Q113 50 128 55"/>
+<path fill="var(--b)" d="M134 80 L160 64 Q162 84 157 93 Q150 100 143 93 Q139 87 134 80Z"/>
+<path fill="none" stroke="var(--c)" stroke-width="2.5" stroke-linecap="round" d="M149 80 L151 91"/>
+<path fill="none" stroke="var(--c)" stroke-width="2.5" stroke-linecap="round" d="M141 79 L157 70"/>
+<circle fill="var(--n)" cx="180" cy="40" r="8"/>
+</symbol></defs></svg>
+
+<header><div class="in">
+  <a class="logo" href="/" aria-label="westruggle., home"><svg class="wolf"><use href="#wolf"/></svg><span>westruggle<span class="dot">.</span></span></a>
+  <nav aria-label="Pagine"><a href="/">App</a><a href="/sorso/" aria-current="page">sorso.</a><a href="/chi-siamo/">Chi siamo</a><a href="/sorso/privacy/">Privacy</a></nav>
+</div></header>
+
+<main>
+  <div class="band"><div class="in shgrid">
+    <div>
+      <p style="font-weight:800;font-size:28px">sorso<span class="dot">.</span></p>
+      <h1 style="margin-top:14px;font-size:clamp(42px,6vw,80px)">Bevi. Tocca. Guarda l'acqua salire<span class="dot">.</span></h1>
+      <p class="lead">Un tocco per ogni bicchiere: lo schermo si riempie fino all'obiettivo del giorno. Non c'è altro da imparare.</p>
+      <div class="cta"><span class="play"><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1.5v21L20 12z" fill="currentColor"/></svg><span><small>Presto su</small>Google Play</span></span><span class="muted">Gratis · Senza banner · Android 8 o successivo</span></div>
+    </div>
+    <div class="duo" aria-hidden="true">
+      <div class="ph"><div class="s"><img src="/img/home_light.webp" alt=""></div></div>
+      <div class="ph"><div class="s"><img src="/img/home_dark.webp" alt=""></div></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-bottom:0"><div class="in galhead">
+    <div><h2>Tutto qui. Ed è abbastanza<span class="dot">.</span></h2><p class="muted" style="margin-top:10px">Queste sono le schermate della versione gratuita, senza scadenza.</p></div>
+    <div class="arrows"><button id="prev" aria-label="Schermata precedente">←</button><button id="next" aria-label="Schermata successiva">→</button></div>
+  </div></div>
+  <div class="gal" id="gal"></div>
+
+  <div class="band"><div class="in homescr">
+    <div>
+      <h2>Anche dalla schermata Home<span class="dot">.</span></h2>
+      <p class="lead">Tre widget gratuiti per aggiungere un bicchiere senza aprire l'app: il livello di oggi, i tasti rapidi e i giorni di fila. Il quarto, la settimana a colonne, arriva con Sostenitore. Tutti seguono il tema chiaro o scuro del telefono.</p>
+    </div>
+    <div class="duo" aria-hidden="true">
+      <div class="ph"><div class="s"><div class="wall"><div class="clock">9:41<small>venerdì 18 dicembre</small></div><img src="/img/w_level_light.png" alt=""><img src="/img/w_streak_light.png" alt=""><img class="wide" src="/img/w_bar_light.png" alt=""><img class="wide" src="/img/w_week_light.png" alt=""><div class="apps"><i></i><i></i><i class="me">s.</i><i></i></div></div></div></div>
+      <div class="ph"><div class="s"><div class="wall n"><div class="clock">22:10<small>venerdì 18 dicembre</small></div><img src="/img/w_level_dark.png" alt=""><img src="/img/w_streak_dark.png" alt=""><img class="wide" src="/img/w_bar_dark.png" alt=""><img class="wide" src="/img/w_week_dark.png" alt=""><div class="apps"><i></i><i></i><i class="me">s.</i><i></i></div></div></div></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="in sup">
+    <div>
+      <h2>sorso. Sostenitore<span class="dot">.</span></h2>
+      <p class="lead" style="margin-top:14px">Un solo acquisto, una volta sola, per chi vuole qualcosa in più e aiutare l'app a crescere. Niente abbonamenti, niente account. Tutto l'essenziale resta gratis.</p>
+      <ul class="feats">
+        <li><b>Statistiche</b><span>La settimana, il mese e l'anno, ognuno confrontato col periodo prima. Il giorno della settimana in cui bevi di più, l'ora in cui di solito raggiungi l'obiettivo, come si divide quello che bevi tra mattino, pranzo, pomeriggio e sera. E l'anno intero a quadretti, un giorno per casella.</span></li>
+        <li><b>Altre bevande</b><span>Frizzante, tè, tisana, caffè, latte, succo, sport e bibita, ognuna col suo colore: nel bicchiere si vedono a strati. Puoi aggiungere anche le tue, con nome, colore e misura, e decidere quanto contano.</span></li>
+        <li><b>Alcolici, a parte</b><span>Birra, vino, prosecco, spritz, cocktail e shot si segnano in un gruppo separato e non contano per l'obiettivo. Dopo uno, sorso. ti propone un bicchiere d'acqua. Se non ti servono, li nascondi.</span></li>
+        <li><b>Colori e icone</b><span>Otto palette oltre al Classico, ognuna in chiaro e in scuro, con l'icona dell'app abbinata.</span></li>
+        <li><b>Widget della settimana</b><span>Gli ultimi sette giorni a colonne, con la media, sulla schermata Home.</span></li>
+        <li><b>Promemoria su misura</b><span>Ogni ora, ogni ora e mezza, ogni due o ogni tre ore, invece delle due ore fisse.</span></li>
+      </ul>
+    </div>
+    <div class="duo" aria-hidden="true">
+      <div class="ph"><div class="s"><img src="/img/stats_month_light.webp" alt="Statistiche del mese"></div></div>
+      <div class="ph"><div class="s"><img src="/img/drinks_home_light.webp" alt="Home con la barra divisa per bevanda"></div></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="in galhead">
+    <h2>Nove colori, di giorno e di notte<span class="dot">.</span></h2>
+    <div class="arrows"><button id="pprev" aria-label="Colore precedente">←</button><button id="pnext" aria-label="Colore successivo">→</button></div>
+  </div></div>
+  <div class="gal pal" id="pal"></div>
+
+  <div class="band free"><div class="in shgrid" style="align-items:start">
+    <div><div class="big">Gratis.<br>Per davvero.</div><p style="margin-top:22px;max-width:24em;font-size:19px">Niente banner, niente abbonamenti, niente account. E dato che non raccoglie nulla, non c'è nulla da vendere. <a href="/sorso/privacy/">Leggi l'informativa privacy →</a></p></div>
+    <ul class="facts">
+      <li><b>Prezzo</b><span>Gratis tutto l'essenziale. Sostenitore è un acquisto facoltativo, una volta sola.</span></li>
+      <li><b>Pubblicità</b><span>Nessuna, e nessun tracciamento.</span></li>
+      <li><b>Account</b><span>Nessuno. Apri e inizi.</span></li>
+      <li><b>Internet</b><span>L'app non ha il permesso di accedere alla rete.</span></li>
+      <li><b>Permessi</b><span>Solo le notifiche, e solo se attivi i promemoria.</span></li>
+      <li><b>Backup</b><span>Lo decidi tu: esporti lo storico in un file e lo reimporti quando vuoi.</span></li>
+    </ul>
+  </div></div>
+</main>
+
+<footer class="band"><div class="in">
+  <div class="big"><svg class="wolf" aria-hidden="true"><use href="#wolf"/></svg>westruggle<span class="dot">.</span></div>
+  <ul><li><a href="/sorso/">sorso.</a></li><li><a href="/chi-siamo/">Chi siamo</a></li><li><a href="/sorso/privacy/">Privacy</a></li><li><a href="mailto:EMAIL">EMAIL</a></li></ul>
+</div></footer>
+<script src="/sorso/sorso.js" defer></script>
+</body>
+</html>
