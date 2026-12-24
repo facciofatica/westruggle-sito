@@ -1,6 +1,6 @@
 {
   const shots = [
-    ['onboarding_light','Primo avvio','Scegli quanta acqua vuoi bere al giorno, o fatti aiutare a sceglierlo. È tutta la configurazione.'],
+    ['onboarding_light','Primo avvio','Scegli quanta acqua vuoi bere al giorno, o fatti aiutare a sceglierlo. Se hai già uno storico, lo importi da qui.'],
     ['home_light','Oggi','Tocca un formato e l\'acqua sale. Quando raggiunge il numero, il numero cambia colore.'],
     ['sips_light','Sorsi di oggi','Ogni sorso con la sua ora. Toccalo per correggerlo, o toglilo se hai sbagliato.'],
     ['other_light','Altra quantità','Per la bottiglietta da 330 o la tazza da 200: scorri il righello e aggiungi.'],
