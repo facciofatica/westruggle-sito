@@ -3,7 +3,7 @@
     ['onboarding_light','Primo avvio','Scegli quanta acqua vuoi bere al giorno, o fatti aiutare a sceglierlo. Se hai già uno storico, lo importi da qui.'],
     ['home_light','Oggi','Tocca un formato e l\'acqua sale. Quando raggiunge il numero, il numero cambia colore.'],
     ['sips_light','Sorsi di oggi','Ogni sorso con la sua ora. Toccalo per correggerlo, o toglilo se hai sbagliato.'],
-    ['other_light','Altra quantità','Per la bottiglietta da 330 o la tazza da 200: scorri il righello e aggiungi.'],
+    ['other_light','Altra quantità','Per la bottiglietta da 330 o la tazza da 200: scorri il righello, o scrivi il numero, e aggiungi.'],
     ['home_light_reached','Obiettivo raggiunto','Schermo pieno: per oggi hai finito.'],
     ['streak_light','Giorni di fila','Ogni obiettivo raggiunto aggiunge uno strato. Se salti un giorno il serbatoio si svuota, ma il record resta.'],
     ['settings_light','Impostazioni','Obiettivo, unità, tasti rapidi, promemoria, backup e tema, in una pagina sola.'],
